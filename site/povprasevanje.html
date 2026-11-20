@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Povpraševanje | Vrtine Palir</title>
+<meta name="description" content="Brezplačna ponudba za vrtino za vodo ali ogrevanje.">
+<link rel="icon" href="assets/img/cropped-favicon.png">
+<link rel="preload" href="assets/fonts/ABCWhyte-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="povprasevanje">
+<main>
+<section class="phero" style="padding-bottom:clamp(90px,10vw,200px)">
+  <p class="crumbs"><a href="index.html">Domov</a><span>/</span><span>Povpraševanje</span></p>
+  <div class="form-wrap">
+    <div class="form-side">
+      <h1 class="d1" style="font-size:clamp(48px,6vw,140px)">Kaj lahko storimo <span class="blue">za vas?</span></h1>
+      <div class="frame"><img src="assets/img/Z80_1088_resize.jpg" alt="Svetovanje stranki"></div>
+      <p class="lead">Vrtina za ogrevanje vam dolgoročno nudi cenovno najugodnejšo in energijsko izjemno učinkovito rešitev, ki lahko zniža stroške ogrevanja do 80 %. Vrtina za vodo pa lastno oskrbo s pitno vodo, namakanje iz lastnega zajetja, ponikanje ali tehnološko vodo.</p>
+    </div>
+    <form class="fcard" id="inq" novalidate onsubmit="return false">
+      <div class="fprog"><i></i><i></i><i></i><i></i></div>
+      <div class="fstep"><h3>Kakšno vrtino potrebujete?</h3><div class="opts"><label class="opt"><input type="radio" name="tip" value="ogrevanje" required><span>Vrtina za ogrevanje</span></label><label class="opt"><input type="radio" name="tip" value="voda" required><span>Vrtina za vodo</span></label></div></div>
+      <div class="fstep">
+        <div data-for="ogrevanje"><h3>Za kakšen objekt želite ogrevanje?</h3><div class="opts"><label class="opt"><input type="radio" name="objekt" value="stan" required><span>Stanovanjski objekt</span></label><label class="opt"><input type="radio" name="objekt" value="posl" required><span>Poslovna stavba</span></label><label class="opt wide"><input type="radio" name="objekt" value="drugo" required><span>Drugo</span></label></div>
+        <h3>Kakšne so vaše toplotne potrebe?</h3><div class="opts"><label class="opt wide"><input type="radio" name="potrebe" value="17"><span>Do 17.000 kWh/a ali do 2000 l kurilnega olja letno</span></label><label class="opt wide"><input type="radio" name="potrebe" value="20"><span>Do 20.000 kWh/a ali do 2300 l kurilnega olja letno</span></label><label class="opt wide"><input type="radio" name="potrebe" value="21"><span>Do 21.000 kWh/a ali do 2500 l kurilnega olja letno</span></label><label class="opt wide"><input type="radio" name="potrebe" value="drugo"><span>Drugo ali ne vem</span></label></div></div>
+        <div data-for="voda"><h3>Za kakšen namen želite vodo?</h3><div class="opts"><label class="opt"><input type="radio" name="namen" value="namakanje"><span>Za namakanje</span></label><label class="opt"><input type="radio" name="namen" value="kmetijstvo"><span>Za kmetijstvo</span></label><label class="opt"><input type="radio" name="namen" value="ponikanje"><span>Za ponikanje</span></label><label class="opt"><input type="radio" name="namen" value="drugo"><span>Drugo</span></label></div></div>
+      </div>
+      <div class="fstep"><h3>Za pregled terena</h3><div class="fields">
+        <label>Lokacija vrtanja *<input name="lokacija" required placeholder="Kraj ali naslov"></label><label>Št. parcele<input name="parcela"></label>
+        <label class="wide">Imate kakšno sporočilo za nas?<textarea name="sporocilo"></textarea></label>
+        <label class="wide">Priponka (gif, jpeg, png, pdf, doc)<input type="file" name="priponka"></label></div></div>
+      <div class="fstep"><h3>Kontaktni podatki</h3><div class="fields">
+        <label class="wide">Ime in priimek *<input name="ime" required autocomplete="name"></label>
+        <label>Telefonska številka *<input name="tel" required type="tel" autocomplete="tel"></label><label>E-mail naslov *<input name="email" required type="email" autocomplete="email"></label>
+        <label>Naslov *<input name="naslov" required autocomplete="street-address"></label><label>Pošta *<input name="posta" required></label></div></div>
+      <div class="fnav"><button type="button" class="btn btn-ghost" id="fBack">Nazaj</button><button type="button" class="btn btn-blue" id="fNext">Naprej</button></div>
+    </form>
+    <template id="fDone"><div class="fdone"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><circle cx="32" cy="32" r="29"/><path d="M20 33l8 8 16-17"/></svg><h3 class="d3">Uspešno ste poslali povpraševanje.</h3><p class="lead" style="margin-top:16px">Odgovorili vam bomo v najkrajšem možnem času.</p></div></template>
+  </div>
+</section>
+</main>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>
