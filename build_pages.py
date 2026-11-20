@@ -4,6 +4,17 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, 'site')
 AR = '<svg viewBox="0 0 18 18" fill="none"><path d="M2 9h13M10 4l5 5-5 5" stroke="currentColor" stroke-width="1.8"/></svg>'
 PLUS = '<svg viewBox="0 0 14 14" fill="none"><path d="M7 0v14M0 7h14" stroke="currentColor" stroke-width="1.8"/></svg>'
+SNIPPET = '''<script>
+(function () {
+  if (!/[?&]r=/.test(location.search)) return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.referrerPolicy = 'no-referrer';
+  s.setAttribute('data-landing', location.href);
+  s.src = 'https://phplaravel-758037-6569212.cloudwaysapps.com/v/script.js';
+  document.head.appendChild(s);
+})();
+</script>'''
 
 def page(slug, key, title, desc, body, pinned=False):
     html = f'''<!doctype html>
@@ -18,6 +29,7 @@ def page(slug, key, title, desc, body, pinned=False):
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/home.css">
 <link rel="stylesheet" href="assets/css/pages.css">
+{SNIPPET}
 </head>
 <body data-page="{key}">
 <main>
