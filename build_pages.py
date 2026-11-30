@@ -22,6 +22,7 @@ def page(slug, key, title, desc, body, pinned=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>{title} | Vrtine Palir</title>
 <meta name="description" content="{desc}">
 <link rel="icon" href="assets/img/cropped-favicon.png">
